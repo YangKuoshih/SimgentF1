@@ -2554,6 +2554,21 @@
    "sha256": "8fd24d8359c5f8436994791a1bd31d7e610374d8f7375db0e517cf13207d4208",
    "fetched_at": "2026-11-22T18:03:26Z"
   },
+  "jolpica/2026_22_laps_all.json": {
+   "source": "https://api.jolpi.ca/ergast/f1/2026/22/laps.json (all pages merged)",
+   "sha256": "6812cb5853bc00b1b55472ca00ff0850e5a6b95a96ebcce23e176f9af9cad7a7",
+   "fetched_at": "2026-11-29T20:29:21Z"
+  },
+  "jolpica/2026_22_pitstops.json": {
+   "source": "https://api.jolpi.ca/ergast/f1/2026/22/pitstops.json?limit=100",
+   "sha256": "9955c145b49feb54583bc67e94081dc8b629c9a6700e27eb8abd29e2e2999fc4",
+   "fetched_at": "2026-11-29T20:29:15Z"
+  },
+  "jolpica/2026_22_results.json": {
+   "source": "https://api.jolpi.ca/ergast/f1/2026/22/results.json?limit=40",
+   "sha256": "e028f97c7216a0f58961e7fe4ca67272b5c4287be3a825236045f1bea39b9e49",
+   "fetched_at": "2026-11-29T20:29:15Z"
+  },
   "jolpica/2026_2_laps_all.json": {
    "source": "https://api.jolpi.ca/ergast/f1/2026/2/laps.json (all pages merged)",
    "sha256": "e7feced57027f44e4f21a10daf4292e1b94e5d4688649d3a94c46f6dee2616fe",
@@ -2772,14 +2787,14 @@
   },
   "jolpica/2026_constructorStandings.json": {
    "source": "https://api.jolpi.ca/ergast/f1/2026/constructorStandings.json?limit=40",
-   "sha256": "79bcf3b1d3dd83d5a1a93f9d399ca9cd07a5912bafdc1bb3e1e3d91eeac80b9b",
-   "fetched_at": "2026-11-29T00:52:50Z",
+   "sha256": "3bdc0c8918bb03f4db60516d94de6098e6bb45740f220513221855b368ef0b3b",
+   "fetched_at": "2026-11-29T20:32:36Z",
    "note": "corrected by revalidate"
   },
   "jolpica/2026_driverStandings.json": {
    "source": "https://api.jolpi.ca/ergast/f1/2026/driverStandings.json?limit=40",
-   "sha256": "fd92247b4274b30ad0abc592a3e839dd2b6701fc8c1d020fdc8bceba011e209a",
-   "fetched_at": "2026-11-29T00:52:51Z",
+   "sha256": "16a81adaaf82d3aa3c9e351958b4a07a624d82d81d74089d4bd274399423f27b",
+   "fetched_at": "2026-11-29T20:32:37Z",
    "note": "corrected by revalidate"
   },
   "jolpica/2026_schedule.json": {
@@ -2790,8 +2805,8 @@
   },
   "jolpica/2026_winners.json": {
    "source": "https://api.jolpi.ca/ergast/f1/2026/results/1.json?limit=100",
-   "sha256": "d304707ba73133ba4afed30fbe0d3f2511583e43b7c728835325e70d58efb7b6",
-   "fetched_at": "2026-11-22T18:04:34Z",
+   "sha256": "ab0f280d177e86fb3814b0391b56a27785bd29b10adef21c1ad02b140e6b1f42",
+   "fetched_at": "2026-11-29T20:32:37Z",
    "note": "corrected by revalidate"
   },
   "openf1/2023_12_sprint_qualifying.json": {

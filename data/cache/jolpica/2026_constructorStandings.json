@@ -17,8 +17,8 @@
             {
               "position": "1",
               "positionText": "1",
-              "points": "666",
-              "wins": "12",
+              "points": "709",
+              "wins": "13",
               "Constructor": {
                 "constructorId": "mercedes",
                 "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_in_Formula_One",
@@ -29,7 +29,7 @@
             {
               "position": "2",
               "positionText": "2",
-              "points": "517",
+              "points": "531",
               "wins": "2",
               "Constructor": {
                 "constructorId": "ferrari",
@@ -41,7 +41,7 @@
             {
               "position": "3",
               "positionText": "3",
-              "points": "440",
+              "points": "456",
               "wins": "4",
               "Constructor": {
                 "constructorId": "red_bull",
@@ -53,7 +53,7 @@
             {
               "position": "4",
               "positionText": "4",
-              "points": "431",
+              "points": "456",
               "wins": "3",
               "Constructor": {
                 "constructorId": "mclaren",
@@ -65,7 +65,7 @@
             {
               "position": "5",
               "positionText": "5",
-              "points": "114",
+              "points": "116",
               "wins": "0",
               "Constructor": {
                 "constructorId": "rb",
@@ -101,7 +101,7 @@
             {
               "position": "8",
               "positionText": "8",
-              "points": "28",
+              "points": "29",
               "wins": "0",
               "Constructor": {
                 "constructorId": "audi",
