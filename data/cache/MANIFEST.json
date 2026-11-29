@@ -2772,14 +2772,14 @@
   },
   "jolpica/2026_constructorStandings.json": {
    "source": "https://api.jolpi.ca/ergast/f1/2026/constructorStandings.json?limit=40",
-   "sha256": "6291ae2cc90598e9a14c29cb01ca7d891b07bdcbe7b9babb704a9c77f513132e",
-   "fetched_at": "2026-11-22T18:04:33Z",
+   "sha256": "79bcf3b1d3dd83d5a1a93f9d399ca9cd07a5912bafdc1bb3e1e3d91eeac80b9b",
+   "fetched_at": "2026-11-29T00:52:50Z",
    "note": "corrected by revalidate"
   },
   "jolpica/2026_driverStandings.json": {
    "source": "https://api.jolpi.ca/ergast/f1/2026/driverStandings.json?limit=40",
-   "sha256": "659f1255be521018d484a71ac0363127727747fde0ae6b9e4837ce3c1d6e63c2",
-   "fetched_at": "2026-11-22T18:04:34Z",
+   "sha256": "fd92247b4274b30ad0abc592a3e839dd2b6701fc8c1d020fdc8bceba011e209a",
+   "fetched_at": "2026-11-29T00:52:51Z",
    "note": "corrected by revalidate"
   },
   "jolpica/2026_schedule.json": {
