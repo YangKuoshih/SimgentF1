@@ -2787,14 +2787,14 @@
   },
   "jolpica/2026_constructorStandings.json": {
    "source": "https://api.jolpi.ca/ergast/f1/2026/constructorStandings.json?limit=40",
-   "sha256": "3bdc0c8918bb03f4db60516d94de6098e6bb45740f220513221855b368ef0b3b",
-   "fetched_at": "2026-11-29T20:32:36Z",
+   "sha256": "aab6d1a06526130b312a3ddc8cfdd9465bfd93616a6bf4a187de30f2fca65fff",
+   "fetched_at": "2026-12-05T20:30:25Z",
    "note": "corrected by revalidate"
   },
   "jolpica/2026_driverStandings.json": {
    "source": "https://api.jolpi.ca/ergast/f1/2026/driverStandings.json?limit=40",
-   "sha256": "16a81adaaf82d3aa3c9e351958b4a07a624d82d81d74089d4bd274399423f27b",
-   "fetched_at": "2026-11-29T20:32:37Z",
+   "sha256": "aa1c209c2768e2d38958a113c4c7d173b5e2e299eec20eaa0f83532efc16da1d",
+   "fetched_at": "2026-12-05T20:30:30Z",
    "note": "corrected by revalidate"
   },
   "jolpica/2026_schedule.json": {
@@ -3063,6 +3063,11 @@
    "source": "https://api.openf1.org/v1/session_result?session_key=11424",
    "sha256": "42b1a2f881504ddee735186298fb3cb5fd7f5fa1d947e258d3907ddc5705bca4",
    "fetched_at": "2026-11-28T19:59:00Z"
+  },
+  "openf1/2026_23_qualifying.json": {
+   "source": "https://api.openf1.org/v1/session_result?session_key=11432",
+   "sha256": "479867525926e0bfba90d8727bca198c667286624450255d3a8b560daedd6f82",
+   "fetched_at": "2026-12-05T20:27:14Z"
   },
   "openf1/2026_2_sprint_qualifying.json": {
    "source": "https://api.openf1.org/v1/session_result?session_key=11236",
