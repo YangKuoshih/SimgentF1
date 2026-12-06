@@ -2569,6 +2569,21 @@
    "sha256": "e028f97c7216a0f58961e7fe4ca67272b5c4287be3a825236045f1bea39b9e49",
    "fetched_at": "2026-11-29T20:29:15Z"
   },
+  "jolpica/2026_23_laps_all.json": {
+   "source": "https://api.jolpi.ca/ergast/f1/2026/23/laps.json (all pages merged)",
+   "sha256": "1665ace6eca51deb37a776f35423be9352b0680394ba1bb01f555c54b6357e78",
+   "fetched_at": "2026-12-06T19:30:22Z"
+  },
+  "jolpica/2026_23_pitstops.json": {
+   "source": "https://api.jolpi.ca/ergast/f1/2026/23/pitstops.json?limit=100",
+   "sha256": "7a77320f3b53dc455c2297c1e03db2525cf6c047221d242d141a0f5c1a00367c",
+   "fetched_at": "2026-12-06T19:30:16Z"
+  },
+  "jolpica/2026_23_results.json": {
+   "source": "https://api.jolpi.ca/ergast/f1/2026/23/results.json?limit=40",
+   "sha256": "adb759439ef665cef002ef0ba5c8579dc116882490bc73b84a14eff2fb78d2a6",
+   "fetched_at": "2026-12-06T19:30:15Z"
+  },
   "jolpica/2026_2_laps_all.json": {
    "source": "https://api.jolpi.ca/ergast/f1/2026/2/laps.json (all pages merged)",
    "sha256": "e7feced57027f44e4f21a10daf4292e1b94e5d4688649d3a94c46f6dee2616fe",
@@ -2787,14 +2802,14 @@
   },
   "jolpica/2026_constructorStandings.json": {
    "source": "https://api.jolpi.ca/ergast/f1/2026/constructorStandings.json?limit=40",
-   "sha256": "aab6d1a06526130b312a3ddc8cfdd9465bfd93616a6bf4a187de30f2fca65fff",
-   "fetched_at": "2026-12-05T20:30:25Z",
+   "sha256": "59be71b3fea32bf608a8a1b645df61ca02615cb602b75668cd91a22010a5b3f4",
+   "fetched_at": "2026-12-06T19:33:37Z",
    "note": "corrected by revalidate"
   },
   "jolpica/2026_driverStandings.json": {
    "source": "https://api.jolpi.ca/ergast/f1/2026/driverStandings.json?limit=40",
-   "sha256": "aa1c209c2768e2d38958a113c4c7d173b5e2e299eec20eaa0f83532efc16da1d",
-   "fetched_at": "2026-12-05T20:30:30Z",
+   "sha256": "e826ca2ef7a1bf5791a53bc048944db50c1d50951deb77878f5cceaffb8e3bce",
+   "fetched_at": "2026-12-06T19:33:38Z",
    "note": "corrected by revalidate"
   },
   "jolpica/2026_schedule.json": {
