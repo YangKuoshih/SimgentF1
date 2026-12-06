@@ -2820,8 +2820,8 @@
   },
   "jolpica/2026_winners.json": {
    "source": "https://api.jolpi.ca/ergast/f1/2026/results/1.json?limit=100",
-   "sha256": "ab0f280d177e86fb3814b0391b56a27785bd29b10adef21c1ad02b140e6b1f42",
-   "fetched_at": "2026-11-29T20:32:37Z",
+   "sha256": "6a52ae9f4467918adbdcaed93805292d6cc27d40ef5249413bb05671ab8b62dc",
+   "fetched_at": "2026-12-06T20:31:58Z",
    "note": "corrected by revalidate"
   },
   "openf1/2023_12_sprint_qualifying.json": {
