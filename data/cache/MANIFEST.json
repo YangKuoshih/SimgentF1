@@ -1386,10 +1386,10 @@
    "note": "verified against Jolpica 2026-10-08"
   },
   "jolpica/2023_19_results.json": {
-   "source": "https://api.jolpi.ca/ergast/f1/2023/19/results.json",
-   "sha256": "ef2c33a05bec0f9b44605d2e772d47acf9c840b75a079709e24704ff69299304",
-   "fetched_at": "2026-10-08T18:37:48Z",
-   "note": "verified against Jolpica 2026-10-08"
+   "source": "https://api.jolpi.ca/ergast/f1/2023/19/results.json?limit=40",
+   "sha256": "d0fa96a52aea51700319bb970d714c924c0bc51560ef09e17c2e23d128ce9a1b",
+   "fetched_at": "2026-12-16T15:05:10Z",
+   "note": "corrected by revalidate"
   },
   "jolpica/2023_1_pitstops.json": {
    "source": "https://api.jolpi.ca/ergast/f1/2023/1/pitstops.json",
