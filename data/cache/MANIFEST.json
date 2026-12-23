@@ -1878,10 +1878,10 @@
    "note": "verified against Jolpica 2026-10-08"
   },
   "jolpica/2024_20_results.json": {
-   "source": "https://api.jolpi.ca/ergast/f1/2024/20/results.json",
-   "sha256": "e8745832e70a11e0fa2811bedfd32d7ab2ebe36806f6ed40e54dd35ba3c0e441",
-   "fetched_at": "2026-10-08T18:37:48Z",
-   "note": "verified against Jolpica 2026-10-08"
+   "source": "https://api.jolpi.ca/ergast/f1/2024/20/results.json?limit=40",
+   "sha256": "46fcac16db779bb34abb46eb9e23b0193d5db18cd2ae153a22f0517456dcb3d7",
+   "fetched_at": "2026-12-23T11:12:21Z",
+   "note": "corrected by revalidate"
   },
   "jolpica/2024_21_pitstops.json": {
    "source": "https://api.jolpi.ca/ergast/f1/2024/21/pitstops.json",
@@ -2016,10 +2016,10 @@
    "note": "verified against Jolpica 2026-10-08"
   },
   "jolpica/2024_3_results.json": {
-   "source": "https://api.jolpi.ca/ergast/f1/2024/3/results.json",
-   "sha256": "8f3b2bf5ba315b6e60ccaa0e1403e48c077ef7d5be71e0ada0d50a183ac146d7",
-   "fetched_at": "2026-10-08T18:37:48Z",
-   "note": "verified against Jolpica 2026-10-08"
+   "source": "https://api.jolpi.ca/ergast/f1/2024/3/results.json?limit=40",
+   "sha256": "915fb454999a8eaab45c3c1cb4e835c1e336cd7206fb9f4fcd3f316e8f67e51e",
+   "fetched_at": "2026-12-23T11:13:27Z",
+   "note": "corrected by revalidate"
   },
   "jolpica/2024_4_pitstops.json": {
    "source": "https://api.jolpi.ca/ergast/f1/2024/4/pitstops.json",
@@ -2202,10 +2202,10 @@
    "note": "verified against Jolpica 2026-10-08"
   },
   "jolpica/2025_1_results.json": {
-   "source": "https://api.jolpi.ca/ergast/f1/2025/1/results.json",
-   "sha256": "786597992382dda4bef7bcfb09f10e65b30c8ec85526da9bf0dd6a7b5161c02e",
-   "fetched_at": "2026-10-08T18:37:48Z",
-   "note": "verified against Jolpica 2026-10-08"
+   "source": "https://api.jolpi.ca/ergast/f1/2025/1/results.json?limit=40",
+   "sha256": "56ecd3bfe46229e5e07c56ad4e7a5fc33e5425416ccbaacb099a2d3126874ce3",
+   "fetched_at": "2026-12-23T11:14:37Z",
+   "note": "corrected by revalidate"
   },
   "jolpica/2025_21_sprint.json": {
    "source": "https://api.jolpi.ca/ergast/f1/2025/21/sprint.json",
