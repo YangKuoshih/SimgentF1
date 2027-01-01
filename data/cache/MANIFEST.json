@@ -2825,6 +2825,26 @@
    "fetched_at": "2026-12-06T20:31:58Z",
    "note": "corrected by revalidate"
   },
+  "jolpica/2027_constructorStandings.json": {
+   "source": "https://api.jolpi.ca/ergast/f1/2027/constructorStandings.json?limit=40",
+   "sha256": "ced7eb5589451208a2f1a1ee66fcbe8228b4536c472158108a4f7f62c4b2c268",
+   "fetched_at": "2027-01-01T06:49:48Z"
+  },
+  "jolpica/2027_driverStandings.json": {
+   "source": "https://api.jolpi.ca/ergast/f1/2027/driverStandings.json?limit=40",
+   "sha256": "77aa8a95d6f887905c418b54c20cd0b6d13fd00cb4a57e448a3bceb1e40770ad",
+   "fetched_at": "2027-01-01T06:49:47Z"
+  },
+  "jolpica/2027_schedule.json": {
+   "source": "https://api.jolpi.ca/ergast/f1/2027.json?limit=40",
+   "sha256": "66b6b030c3375ba352b34e34f5534ad7e6848a7c2ece8e852b42e9955ca1acea",
+   "fetched_at": "2027-01-01T06:49:47Z"
+  },
+  "jolpica/2027_winners.json": {
+   "source": "https://api.jolpi.ca/ergast/f1/2027/results/1.json?limit=100",
+   "sha256": "4298362d0586970cd9c1e5341072a50179d60519dacc70417f4d3db07577cd9e",
+   "fetched_at": "2027-01-01T06:49:54Z"
+  },
   "openf1/2023_12_sprint_qualifying.json": {
    "source": "https://api.openf1.org/v1/session_result?session_key=9286",
    "sha256": "c0903413adf7b085d3042c6a21cdb7252a93a6329a49e8ec45efe979cb4496f8",
